@@ -1,0 +1,242 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5A2CB481-DC9C-4476-BCD5-FD955B663680}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>QLThuVien_Form</RootNamespace>
+    <AssemblyName>QLThuVien_Form</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BaoCao_Thongke.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BaoCao_Thongke.Designer.cs">
+      <DependentUpon>BaoCao_Thongke.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DangNhap.Designer.cs">
+      <DependentUpon>DangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HomePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HomePage.Designer.cs">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PhieuMuonTra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PhieuMuonTra.Designer.cs">
+      <DependentUpon>PhieuMuonTra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QLDocGia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLDocGia.Designer.cs">
+      <DependentUpon>QLDocGia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLSach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLSach.Designer.cs">
+      <DependentUpon>QLSach.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLSach_nxb.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLSach_nxb.Designer.cs">
+      <DependentUpon>QLSach_nxb.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLSach_sach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLSach_sach.Designer.cs">
+      <DependentUpon>QLSach_sach.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLSach_tacgia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLSach_tacgia.Designer.cs">
+      <DependentUpon>QLSach_tacgia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLSach_theloai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLSach_theloai.Designer.cs">
+      <DependentUpon>QLSach_theloai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLThuThu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLThuThu.Designer.cs">
+      <DependentUpon>QLThuThu.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BaoCao_Thongke.resx">
+      <DependentUpon>BaoCao_Thongke.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DangNhap.resx">
+      <DependentUpon>DangNhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HomePage.resx">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PhieuMuonTra.resx">
+      <DependentUpon>PhieuMuonTra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="QLDocGia.resx">
+      <DependentUpon>QLDocGia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLSach.resx">
+      <DependentUpon>QLSach.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLSach_nxb.resx">
+      <DependentUpon>QLSach_nxb.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLSach_sach.resx">
+      <DependentUpon>QLSach_sach.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLSach_tacgia.resx">
+      <DependentUpon>QLSach_tacgia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLSach_theloai.resx">
+      <DependentUpon>QLSach_theloai.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLThuThu.resx">
+      <DependentUpon>QLThuThu.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Animation - 1744394730718.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Animation - 1744395211568.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logout.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\z5236282956940_6ff7faf2f79f705ed72a1611e7fdeed8.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\25aa7a5c62e688bf2f690ccefcaf6ac0.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1336ae5845f6e180b769e97b87d03704.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pen.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ảnh chụp màn hình 2025-04-11 212107.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Lovepik_com-401957994-school-library.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\10fd20d9a4bbc60ef41143fe5e3859b6.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\48dfcdebf999a76f4ddfeb7b3fde84c0.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\48dfcdebf999a76f4ddfeb7b3fde84c01.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2549d36d00aa2397306500bad136f644.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stack-of-books-on-a-brown-background-concept-for-world-book-day-photo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stack-of-books-on-a-brown-background-concept-for-world-book-day-photo1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\QLThuVien_BUS\QLThuVien_BUS.csproj">
+      <Project>{40a7b4de-4357-47a8-865e-62609f822748}</Project>
+      <Name>QLThuVien_BUS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\QLThuVien_DTO\QLThuVien_DTO.csproj">
+      <Project>{4aa64088-f361-48a5-8f14-b9a03b9f6f3c}</Project>
+      <Name>QLThuVien_DTO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
